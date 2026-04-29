@@ -1,0 +1,52 @@
+sudo apt-get update && sudo apt-get install -y \
+  # Core
+  r-base r-base-dev build-essential gcc g++ gfortran make cmake pkg-config git \
+  # Java
+  default-jdk \
+  # SSL / curl / web
+  libssl-dev libcurl4-openssl-dev libxml2-dev libssh2-1-dev \
+  # Databases
+  libpq-dev libmariadb-dev libmariadb-dev-compat libsqlite3-dev unixodbc-dev \
+  # Geospatial
+  libgdal-dev libgeos-dev libproj-dev libudunits2-dev gdal-bin \
+  # Graphics / fonts
+  libcairo2-dev libx11-dev libxt-dev libpng-dev libjpeg-dev libtiff-dev \
+  libharfbuzz-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev \
+  libwebp-dev gsfonts \
+  # ImageMagick (magick package)
+  libmagick++-dev \
+  # PDF (pdftools)
+  libpoppler-cpp-dev poppler-data \
+  # 3D / OpenGL (rgl, rayshader)
+  libgl1-mesa-dev libglu1-mesa-dev \
+  # Graphs / optimization
+  libglpk-dev libgmp3-dev \
+  # Protobuf
+  libabsl-dev libprotobuf-dev libprotoc-dev protobuf-compiler \
+  # Text / NLP
+  libicu-dev libjq-dev libpoppler-cpp-dev libtesseract-dev tesseract-ocr \
+  # Tcl/Tk
+  tcl tk tk-dev tk-table \
+  # Node / V8
+  libnode-dev \
+  # Async / Shiny
+  libuv1-dev zlib1g-dev \
+  # Git
+  libgit2-dev \
+  # Math / Science
+  liblapack-dev libblas-dev libopenblas-dev libfftw3-dev libgsl-dev \
+  libmpfr-dev libgmp-dev libboost-all-dev libeigen3-dev \
+  # Sodium / security
+  libsodium-dev \
+  # HPC
+  libopenmpi-dev libomp-dev \
+  # Bioconductor / compression
+  libbz2-dev liblzma-dev libpcre2-dev libhdf5-dev \
+  # Pandoc / LaTeX
+  pandoc \
+  texlive texlive-latex-extra texlive-fonts-recommended texlive-xetex lmodern \
+  # Python (reticulate)
+  python3 python3-pip python3-venv
+
+# After installing JDK:
+sudo R CMD javareconf
